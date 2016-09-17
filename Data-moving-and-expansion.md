@@ -1,7 +1,7 @@
 ## Data moving and expansion ##
 
-`DESCRIPTION     TYPE    OLD LOCATION    NEW LOCATION    `
-`-----------     ----    -------------   -------------   `
+`DESCRIPTION     TYPE    OLD LOCATION    NEW LOCATION    
+`-----------     ----    -------------   -------------   
 `Events          PTR     C40000-C40341   C40000-C40401   `
 `Events          DATA    C40342-C41A0F   C40402-C44401   `
 `NPCs            PTR     C41A10-C41D51   YY0000-YY0401   `
