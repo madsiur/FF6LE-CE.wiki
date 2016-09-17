@@ -1,6 +1,6 @@
 ## Data moving and expansion ##
 
-DESCRIPTION     TYPE    OLD LOCATION    NEW LOCATION    
+=DESCRIPTION     TYPE    OLD LOCATION    NEW LOCATION    
 -----------     ----    -------------   -------------   
 Events          PTR     C40000-C40341   C40000-C40401   
 Events          DATA    C40342-C41A0F   C40402-C44401   
@@ -23,4 +23,4 @@ YY = Expanded Data bank
 XX = Expanded Tilemaps starting bank
 ZZ = XX + number of Expanded Tilemaps banks
 
-* Could serve for extra treasure data once SRAM expanded.
+* Could serve for extra treasure data once SRAM expanded.=
